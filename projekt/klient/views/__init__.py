@@ -1,0 +1,1 @@
+"""Jednotlivé obrazovky klienta."""

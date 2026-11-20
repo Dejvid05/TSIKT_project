@@ -1,0 +1,1 @@
+"""Streamlit klient; aplikačné dáta používa iba cez HTTP API."""
