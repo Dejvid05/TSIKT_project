@@ -1,0 +1,361 @@
+date;amount;category;description;external_id
+2026-01-01;2060.01;mzda;Ukážková mesačná mzda;OSO-2026-000001
+2026-01-01;-31.57;doprava;Cestovanie;OSO-2026-000057
+2026-01-02;197.23;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000073
+2026-01-05;-433.53;byvanie;Ukážkové bývanie;OSO-2026-000002
+2026-01-07;-69.90;volny_cas;Voľný čas;OSO-2026-000263
+2026-01-09;-27.67;potraviny;Nákup potravín;OSO-2026-000174
+2026-01-09;-21.54;volny_cas;Voľný čas;OSO-2026-000211
+2026-01-09;-55.46;doprava;Cestovanie;OSO-2026-000267
+2026-01-10;-106.17;investicie;Mesačný investičný vklad;OSO-2026-000003
+2026-01-10;-83.65;potraviny;Nákup potravín;OSO-2026-000049
+2026-01-10;-62.80;volny_cas;Voľný čas;OSO-2026-000192
+2026-01-11;-84.14;potraviny;Nákup potravín;OSO-2026-000199
+2026-01-12;-39.15;ine_vydavky;Bežná platba;OSO-2026-000061
+2026-01-14;-32.76;ine_vydavky;Bežná platba;OSO-2026-000054
+2026-01-15;-100.01;volny_cas;Voľný čas;OSO-2026-000228
+2026-01-16;-45.10;ine_vydavky;Bežná platba;OSO-2026-000219
+2026-01-17;-95.77;volny_cas;Voľný čas;OSO-2026-000189
+2026-01-17;141.41;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000343
+2026-01-19;-119.03;volny_cas;Voľný čas;OSO-2026-000333
+2026-01-20;-88.65;potraviny;Nákup potravín;OSO-2026-000324
+2026-01-21;-51.38;ine_vydavky;Bežná platba;OSO-2026-000252
+2026-01-21;-47.72;potraviny;Nákup potravín;OSO-2026-000260
+2026-01-23;-99.01;ine_vydavky;Bežná platba;OSO-2026-000290
+2026-01-24;-17.64;doprava;Cestovanie;OSO-2026-000159
+2026-01-24;-109.58;volny_cas;Voľný čas;OSO-2026-000224
+2026-01-24;-52.92;doprava;Cestovanie;OSO-2026-000246
+2026-01-25;-61.02;volny_cas;Voľný čas;OSO-2026-000161
+2026-01-25;-50.10;doprava;Cestovanie;OSO-2026-000355
+2026-01-26;-100.45;volny_cas;Voľný čas;OSO-2026-000156
+2026-01-27;-31.57;ine_vydavky;Bežná platba;OSO-2026-000035
+2026-01-27;-81.64;potraviny;Nákup potravín;OSO-2026-000223
+2026-01-29;-16.59;doprava;Cestovanie;OSO-2026-000050
+2026-01-29;-31.46;potraviny;Nákup potravín;OSO-2026-000138
+2026-01-30;192.03;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000127
+2026-01-31;-31.86;doprava;Cestovanie;OSO-2026-000352
+2026-02-01;1297.57;mzda;Ukážková mesačná mzda;OSO-2026-000004
+2026-02-02;-61.07;volny_cas;Voľný čas;OSO-2026-000038
+2026-02-02;-90.34;ine_vydavky;Bežná platba;OSO-2026-000270
+2026-02-03;-42.88;potraviny;Nákup potravín;OSO-2026-000359
+2026-02-04;-12.14;doprava;Cestovanie;OSO-2026-000323
+2026-02-04;-25.68;doprava;Cestovanie;OSO-2026-000339
+2026-02-05;-329.79;byvanie;Ukážkové bývanie;OSO-2026-000005
+2026-02-05;-28.75;doprava;Cestovanie;OSO-2026-000213
+2026-02-06;-80.34;potraviny;Nákup potravín;OSO-2026-000071
+2026-02-06;-18.28;volny_cas;Voľný čas;OSO-2026-000080
+2026-02-08;23.77;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000108
+2026-02-08;-113.30;volny_cas;Voľný čas;OSO-2026-000325
+2026-02-10;-173.30;investicie;Mesačný investičný vklad;OSO-2026-000006
+2026-02-10;-50.29;ine_vydavky;Bežná platba;OSO-2026-000206
+2026-02-10;-9.61;volny_cas;Voľný čas;OSO-2026-000209
+2026-02-12;-60.71;ine_vydavky;Bežná platba;OSO-2026-000330
+2026-02-13;-8.43;doprava;Cestovanie;OSO-2026-000114
+2026-02-16;-61.13;ine_vydavky;Bežná platba;OSO-2026-000097
+2026-02-17;-15.25;doprava;Cestovanie;OSO-2026-000176
+2026-02-17;-82.31;volny_cas;Voľný čas;OSO-2026-000341
+2026-02-18;-85.81;volny_cas;Voľný čas;OSO-2026-000354
+2026-02-20;-65.50;potraviny;Nákup potravín;OSO-2026-000210
+2026-02-20;-7.27;potraviny;Nákup potravín;OSO-2026-000345
+2026-02-21;-54.30;potraviny;Nákup potravín;OSO-2026-000357
+2026-02-22;-3.65;ine_vydavky;Bežná platba;OSO-2026-000160
+2026-02-23;-51.92;doprava;Cestovanie;OSO-2026-000232
+2026-02-25;-115.26;volny_cas;Voľný čas;OSO-2026-000154
+2026-02-25;-33.40;ine_vydavky;Bežná platba;OSO-2026-000358
+2026-02-26;-76.10;volny_cas;Voľný čas;OSO-2026-000041
+2026-02-26;-48.07;doprava;Cestovanie;OSO-2026-000096
+2026-02-27;-19.36;doprava;Cestovanie;OSO-2026-000218
+2026-03-01;1223.71;mzda;Ukážková mesačná mzda;OSO-2026-000007
+2026-03-01;-87.34;potraviny;Nákup potravín;OSO-2026-000281
+2026-03-03;189.53;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000083
+2026-03-05;-447.52;byvanie;Ukážkové bývanie;OSO-2026-000008
+2026-03-05;118.62;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000087
+2026-03-05;-116.82;volny_cas;Voľný čas;OSO-2026-000172
+2026-03-05;-21.74;doprava;Cestovanie;OSO-2026-000274
+2026-03-06;-16.01;volny_cas;Voľný čas;OSO-2026-000184
+2026-03-08;121.83;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000081
+2026-03-08;-7.81;doprava;Cestovanie;OSO-2026-000102
+2026-03-09;-9.32;doprava;Cestovanie;OSO-2026-000136
+2026-03-10;-112.47;investicie;Mesačný investičný vklad;OSO-2026-000009
+2026-03-11;-25.20;doprava;Cestovanie;OSO-2026-000305
+2026-03-13;140.71;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000222
+2026-03-16;-12.85;doprava;Cestovanie;OSO-2026-000078
+2026-03-16;-76.79;potraviny;Nákup potravín;OSO-2026-000086
+2026-03-17;-79.22;potraviny;Nákup potravín;OSO-2026-000294
+2026-03-18;-18.06;ine_vydavky;Bežná platba;OSO-2026-000167
+2026-03-18;-28.64;volny_cas;Voľný čas;OSO-2026-000212
+2026-03-18;-71.03;potraviny;Nákup potravín;OSO-2026-000293
+2026-03-19;99.18;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000043
+2026-03-19;-16.58;doprava;Cestovanie;OSO-2026-000141
+2026-03-20;-117.57;volny_cas;Voľný čas;OSO-2026-000104
+2026-03-20;102.90;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000173
+2026-03-20;-9.53;volny_cas;Voľný čas;OSO-2026-000196
+2026-03-21;-29.59;ine_vydavky;Bežná platba;OSO-2026-000338
+2026-03-22;-33.36;doprava;Cestovanie;OSO-2026-000165
+2026-03-22;-17.63;ine_vydavky;Bežná platba;OSO-2026-000191
+2026-03-22;-3.75;ine_vydavky;Bežná platba;OSO-2026-000201
+2026-03-24;-43.61;doprava;Cestovanie;OSO-2026-000088
+2026-03-24;-6.86;potraviny;Nákup potravín;OSO-2026-000320
+2026-03-26;196.41;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000074
+2026-03-26;64.32;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000095
+2026-03-26;-28.02;doprava;Cestovanie;OSO-2026-000157
+2026-03-26;-47.69;ine_vydavky;Bežná platba;OSO-2026-000349
+2026-03-28;-70.24;potraviny;Nákup potravín;OSO-2026-000069
+2026-03-29;-35.36;potraviny;Nákup potravín;OSO-2026-000084
+2026-03-29;-21.82;ine_vydavky;Bežná platba;OSO-2026-000166
+2026-03-30;-67.57;volny_cas;Voľný čas;OSO-2026-000070
+2026-03-31;-107.25;volny_cas;Voľný čas;OSO-2026-000067
+2026-04-01;1614.30;mzda;Ukážková mesačná mzda;OSO-2026-000010
+2026-04-01;-25.00;volny_cas;Voľný čas;OSO-2026-000121
+2026-04-02;-37.83;doprava;Cestovanie;OSO-2026-000119
+2026-04-02;-51.58;ine_vydavky;Bežná platba;OSO-2026-000124
+2026-04-03;-39.07;volny_cas;Voľný čas;OSO-2026-000126
+2026-04-03;-16.23;potraviny;Nákup potravín;OSO-2026-000292
+2026-04-04;-86.58;potraviny;Nákup potravín;OSO-2026-000129
+2026-04-04;65.37;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000296
+2026-04-05;-624.19;byvanie;Ukážkové bývanie;OSO-2026-000011
+2026-04-07;-6.60;potraviny;Nákup potravín;OSO-2026-000112
+2026-04-07;-45.71;volny_cas;Voľný čas;OSO-2026-000217
+2026-04-08;125.41;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000264
+2026-04-10;-165.22;investicie;Mesačný investičný vklad;OSO-2026-000012
+2026-04-11;-29.76;ine_vydavky;Bežná platba;OSO-2026-000048
+2026-04-13;-8.58;volny_cas;Voľný čas;OSO-2026-000103
+2026-04-14;-41.67;doprava;Cestovanie;OSO-2026-000094
+2026-04-14;-41.37;volny_cas;Voľný čas;OSO-2026-000203
+2026-04-14;-80.55;potraviny;Nákup potravín;OSO-2026-000253
+2026-04-16;-96.43;volny_cas;Voľný čas;OSO-2026-000239
+2026-04-18;-98.88;volny_cas;Voľný čas;OSO-2026-000139
+2026-04-18;-26.86;doprava;Cestovanie;OSO-2026-000238
+2026-04-18;-73.68;potraviny;Nákup potravín;OSO-2026-000285
+2026-04-18;-29.02;potraviny;Nákup potravín;OSO-2026-000287
+2026-04-20;-20.98;potraviny;Nákup potravín;OSO-2026-000275
+2026-04-22;-10.42;volny_cas;Voľný čas;OSO-2026-000262
+2026-04-28;-36.98;doprava;Cestovanie;OSO-2026-000145
+2026-04-29;-37.41;ine_vydavky;Bežná platba;OSO-2026-000034
+2026-05-01;1755.10;mzda;Ukážková mesačná mzda;OSO-2026-000013
+2026-05-02;-25.44;potraviny;Nákup potravín;OSO-2026-000093
+2026-05-05;-408.24;byvanie;Ukážkové bývanie;OSO-2026-000014
+2026-05-06;-89.73;volny_cas;Voľný čas;OSO-2026-000143
+2026-05-06;97.53;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000317
+2026-05-07;-13.78;potraviny;Nákup potravín;OSO-2026-000135
+2026-05-07;-56.39;potraviny;Nákup potravín;OSO-2026-000346
+2026-05-08;-41.19;potraviny;Nákup potravín;OSO-2026-000247
+2026-05-08;-45.24;ine_vydavky;Bežná platba;OSO-2026-000309
+2026-05-08;-86.57;volny_cas;Voľný čas;OSO-2026-000310
+2026-05-09;-39.39;volny_cas;Voľný čas;OSO-2026-000179
+2026-05-09;-86.24;potraviny;Nákup potravín;OSO-2026-000202
+2026-05-10;-85.60;investicie;Mesačný investičný vklad;OSO-2026-000015
+2026-05-12;-19.52;ine_vydavky;Bežná platba;OSO-2026-000169
+2026-05-12;-34.10;potraviny;Nákup potravín;OSO-2026-000308
+2026-05-16;-89.88;potraviny;Nákup potravín;OSO-2026-000197
+2026-05-16;-9.25;ine_vydavky;Bežná platba;OSO-2026-000332
+2026-05-17;-57.55;doprava;Cestovanie;OSO-2026-000326
+2026-05-18;-32.81;doprava;Cestovanie;OSO-2026-000059
+2026-05-18;-76.63;ine_vydavky;Bežná platba;OSO-2026-000186
+2026-05-21;-24.87;doprava;Cestovanie;OSO-2026-000082
+2026-05-21;-13.99;doprava;Cestovanie;OSO-2026-000122
+2026-05-24;-11.75;doprava;Cestovanie;OSO-2026-000319
+2026-05-27;-26.05;doprava;Cestovanie;OSO-2026-000066
+2026-05-30;-96.82;ine_vydavky;Bežná platba;OSO-2026-000134
+2026-05-31;-21.45;potraviny;Nákup potravín;OSO-2026-000152
+2026-06-01;2087.62;mzda;Ukážková mesačná mzda;OSO-2026-000016
+2026-06-01;-86.30;volny_cas;Voľný čas;OSO-2026-000153
+2026-06-03;-97.41;volny_cas;Voľný čas;OSO-2026-000237
+2026-06-04;-34.84;volny_cas;Voľný čas;OSO-2026-000052
+2026-06-05;-302.24;byvanie;Ukážkové bývanie;OSO-2026-000017
+2026-06-05;-31.56;potraviny;Nákup potravín;OSO-2026-000231
+2026-06-05;-29.67;volny_cas;Voľný čas;OSO-2026-000312
+2026-06-06;69.79;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000150
+2026-06-06;-23.71;doprava;Cestovanie;OSO-2026-000221
+2026-06-06;45.24;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000284
+2026-06-07;-34.06;doprava;Cestovanie;OSO-2026-000344
+2026-06-08;-114.81;volny_cas;Voľný čas;OSO-2026-000060
+2026-06-09;114.86;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000131
+2026-06-09;-90.92;volny_cas;Voľný čas;OSO-2026-000254
+2026-06-09;35.59;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000340
+2026-06-10;-87.55;investicie;Mesačný investičný vklad;OSO-2026-000018
+2026-06-10;-44.81;potraviny;Nákup potravín;OSO-2026-000220
+2026-06-11;-67.88;ine_vydavky;Bežná platba;OSO-2026-000265
+2026-06-12;-49.42;doprava;Cestovanie;OSO-2026-000100
+2026-06-12;-90.17;ine_vydavky;Bežná platba;OSO-2026-000273
+2026-06-12;-51.79;volny_cas;Voľný čas;OSO-2026-000360
+2026-06-16;-95.79;ine_vydavky;Bežná platba;OSO-2026-000116
+2026-06-17;-53.40;potraviny;Nákup potravín;OSO-2026-000107
+2026-06-20;-20.28;doprava;Cestovanie;OSO-2026-000255
+2026-06-22;-17.09;ine_vydavky;Bežná platba;OSO-2026-000148
+2026-06-22;186.11;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000280
+2026-06-22;-42.76;doprava;Cestovanie;OSO-2026-000356
+2026-06-23;-83.21;volny_cas;Voľný čas;OSO-2026-000193
+2026-06-24;-34.74;volny_cas;Voľný čas;OSO-2026-000229
+2026-06-24;-25.24;volny_cas;Voľný čas;OSO-2026-000327
+2026-06-25;-74.42;volny_cas;Voľný čas;OSO-2026-000117
+2026-06-25;-34.81;potraviny;Nákup potravín;OSO-2026-000256
+2026-06-26;54.29;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000046
+2026-06-26;-43.70;potraviny;Nákup potravín;OSO-2026-000248
+2026-06-27;-39.48;volny_cas;Voľný čas;OSO-2026-000272
+2026-06-28;-96.74;ine_vydavky;Bežná platba;OSO-2026-000053
+2026-06-28;-13.92;doprava;Cestovanie;OSO-2026-000055
+2026-06-28;-63.94;ine_vydavky;Bežná platba;OSO-2026-000216
+2026-06-29;-55.19;doprava;Cestovanie;OSO-2026-000101
+2026-06-29;138.76;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000164
+2026-06-30;-55.97;doprava;Cestovanie;OSO-2026-000175
+2026-07-01;1912.59;mzda;Ukážková mesačná mzda;OSO-2026-000019
+2026-07-01;-80.14;ine_vydavky;Bežná platba;OSO-2026-000289
+2026-07-02;-78.62;volny_cas;Voľný čas;OSO-2026-000079
+2026-07-04;51.98;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000205
+2026-07-05;-335.06;byvanie;Ukážkové bývanie;OSO-2026-000020
+2026-07-05;80.97;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000075
+2026-07-06;-99.68;volny_cas;Voľný čas;OSO-2026-000307
+2026-07-07;-44.32;ine_vydavky;Bežná platba;OSO-2026-000243
+2026-07-09;-105.00;volny_cas;Voľný čas;OSO-2026-000194
+2026-07-10;-110.62;investicie;Mesačný investičný vklad;OSO-2026-000021
+2026-07-10;-44.31;potraviny;Nákup potravín;OSO-2026-000282
+2026-07-11;-33.41;volny_cas;Voľný čas;OSO-2026-000113
+2026-07-11;-73.30;ine_vydavky;Bežná platba;OSO-2026-000311
+2026-07-12;-14.40;volny_cas;Voľný čas;OSO-2026-000037
+2026-07-13;-50.55;potraviny;Nákup potravín;OSO-2026-000044
+2026-07-13;-37.02;doprava;Cestovanie;OSO-2026-000242
+2026-07-14;171.33;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000227
+2026-07-14;-8.26;ine_vydavky;Bežná platba;OSO-2026-000337
+2026-07-16;-74.89;potraviny;Nákup potravín;OSO-2026-000302
+2026-07-18;-9.92;doprava;Cestovanie;OSO-2026-000182
+2026-07-18;-6.17;volny_cas;Voľný čas;OSO-2026-000321
+2026-07-21;-6.66;doprava;Cestovanie;OSO-2026-000045
+2026-07-22;-70.54;ine_vydavky;Bežná platba;OSO-2026-000064
+2026-07-22;-74.34;potraviny;Nákup potravín;OSO-2026-000125
+2026-07-22;-58.27;doprava;Cestovanie;OSO-2026-000291
+2026-07-23;-107.66;volny_cas;Voľný čas;OSO-2026-000040
+2026-07-26;-45.16;ine_vydavky;Bežná platba;OSO-2026-000214
+2026-07-26;-25.36;doprava;Cestovanie;OSO-2026-000245
+2026-07-26;-15.92;potraviny;Nákup potravín;OSO-2026-000268
+2026-07-27;-20.45;ine_vydavky;Bežná platba;OSO-2026-000316
+2026-07-28;-107.69;volny_cas;Voľný čas;OSO-2026-000236
+2026-07-29;-37.00;potraviny;Nákup potravín;OSO-2026-000230
+2026-07-30;-79.79;ine_vydavky;Bežná platba;OSO-2026-000056
+2026-07-30;-24.31;doprava;Cestovanie;OSO-2026-000133
+2026-07-31;-10.65;doprava;Cestovanie;OSO-2026-000115
+2026-08-01;1208.27;mzda;Ukážková mesačná mzda;OSO-2026-000022
+2026-08-01;-87.44;potraviny;Nákup potravín;OSO-2026-000132
+2026-08-02;-23.55;ine_vydavky;Bežná platba;OSO-2026-000204
+2026-08-02;-17.99;doprava;Cestovanie;OSO-2026-000297
+2026-08-03;34.68;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000109
+2026-08-04;-6.36;ine_vydavky;Bežná platba;OSO-2026-000171
+2026-08-04;-103.07;volny_cas;Voľný čas;OSO-2026-000240
+2026-08-05;-436.48;byvanie;Ukážkové bývanie;OSO-2026-000023
+2026-08-06;-29.23;potraviny;Nákup potravín;OSO-2026-000076
+2026-08-06;-15.38;doprava;Cestovanie;OSO-2026-000118
+2026-08-06;111.11;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000279
+2026-08-07;-57.27;ine_vydavky;Bežná platba;OSO-2026-000180
+2026-08-08;-41.14;volny_cas;Voľný čas;OSO-2026-000187
+2026-08-10;-95.12;investicie;Mesačný investičný vklad;OSO-2026-000024
+2026-08-10;-67.11;potraviny;Nákup potravín;OSO-2026-000077
+2026-08-11;-86.22;potraviny;Nákup potravín;OSO-2026-000144
+2026-08-11;-86.19;ine_vydavky;Bežná platba;OSO-2026-000271
+2026-08-13;-5.56;volny_cas;Voľný čas;OSO-2026-000347
+2026-08-16;-22.61;ine_vydavky;Bežná platba;OSO-2026-000295
+2026-08-19;-71.26;volny_cas;Voľný čas;OSO-2026-000051
+2026-08-20;171.41;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000168
+2026-08-20;-22.70;potraviny;Nákup potravín;OSO-2026-000225
+2026-08-21;-37.61;potraviny;Nákup potravín;OSO-2026-000298
+2026-08-23;-51.34;volny_cas;Voľný čas;OSO-2026-000099
+2026-08-27;-89.61;ine_vydavky;Bežná platba;OSO-2026-000085
+2026-08-28;-4.21;ine_vydavky;Bežná platba;OSO-2026-000170
+2026-08-29;-14.11;potraviny;Nákup potravín;OSO-2026-000303
+2026-08-30;-47.92;doprava;Cestovanie;OSO-2026-000042
+2026-08-30;-64.73;ine_vydavky;Bežná platba;OSO-2026-000047
+2026-08-31;26.61;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000350
+2026-09-01;1666.04;mzda;Ukážková mesačná mzda;OSO-2026-000025
+2026-09-02;-71.82;potraviny;Nákup potravín;OSO-2026-000146
+2026-09-04;-19.19;volny_cas;Voľný čas;OSO-2026-000140
+2026-09-05;-363.22;byvanie;Ukážkové bývanie;OSO-2026-000026
+2026-09-05;-48.69;ine_vydavky;Bežná platba;OSO-2026-000090
+2026-09-05;-34.34;doprava;Cestovanie;OSO-2026-000233
+2026-09-07;-5.84;doprava;Cestovanie;OSO-2026-000251
+2026-09-09;-5.82;ine_vydavky;Bežná platba;OSO-2026-000147
+2026-09-09;-53.53;doprava;Cestovanie;OSO-2026-000286
+2026-09-10;-143.39;investicie;Mesačný investičný vklad;OSO-2026-000027
+2026-09-10;-7.81;doprava;Cestovanie;OSO-2026-000072
+2026-09-10;-17.90;ine_vydavky;Bežná platba;OSO-2026-000348
+2026-09-11;-77.79;volny_cas;Voľný čas;OSO-2026-000105
+2026-09-11;-28.47;volny_cas;Voľný čas;OSO-2026-000195
+2026-09-12;-33.82;potraviny;Nákup potravín;OSO-2026-000244
+2026-09-12;-40.27;ine_vydavky;Bežná platba;OSO-2026-000278
+2026-09-12;-66.31;volny_cas;Voľný čas;OSO-2026-000288
+2026-09-12;-41.36;potraviny;Nákup potravín;OSO-2026-000353
+2026-09-13;-9.15;volny_cas;Voľný čas;OSO-2026-000142
+2026-09-13;-63.69;ine_vydavky;Bežná platba;OSO-2026-000276
+2026-09-15;-58.64;doprava;Cestovanie;OSO-2026-000092
+2026-09-17;-55.06;potraviny;Nákup potravín;OSO-2026-000120
+2026-09-17;-49.49;doprava;Cestovanie;OSO-2026-000190
+2026-09-18;-114.65;volny_cas;Voľný čas;OSO-2026-000089
+2026-09-18;-30.77;ine_vydavky;Bežná platba;OSO-2026-000158
+2026-09-18;-30.15;ine_vydavky;Bežná platba;OSO-2026-000331
+2026-09-19;-88.01;ine_vydavky;Bežná platba;OSO-2026-000342
+2026-09-20;-64.39;volny_cas;Voľný čas;OSO-2026-000162
+2026-09-20;-13.87;volny_cas;Voľný čas;OSO-2026-000335
+2026-09-21;-89.00;volny_cas;Voľný čas;OSO-2026-000128
+2026-09-21;121.61;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000151
+2026-09-23;-69.59;ine_vydavky;Bežná platba;OSO-2026-000149
+2026-09-23;-56.84;doprava;Cestovanie;OSO-2026-000261
+2026-09-24;-86.53;ine_vydavky;Bežná platba;OSO-2026-000329
+2026-09-25;-82.99;potraviny;Nákup potravín;OSO-2026-000208
+2026-09-25;-52.51;doprava;Cestovanie;OSO-2026-000318
+2026-09-26;-49.39;potraviny;Nákup potravín;OSO-2026-000123
+2026-09-26;-71.66;ine_vydavky;Bežná platba;OSO-2026-000207
+2026-09-26;-24.23;ine_vydavky;Bežná platba;OSO-2026-000315
+2026-09-28;-8.40;volny_cas;Voľný čas;OSO-2026-000110
+2026-09-28;-6.31;potraviny;Nákup potravín;OSO-2026-000328
+2026-09-29;-55.71;potraviny;Nákup potravín;OSO-2026-000106
+2026-09-29;-20.68;potraviny;Nákup potravín;OSO-2026-000130
+2026-09-29;-28.43;doprava;Cestovanie;OSO-2026-000226
+2026-10-01;1879.31;mzda;Ukážková mesačná mzda;OSO-2026-000028
+2026-10-03;-81.17;ine_vydavky;Bežná platba;OSO-2026-000065
+2026-10-03;-32.94;doprava;Cestovanie;OSO-2026-000181
+2026-10-03;-87.21;potraviny;Nákup potravín;OSO-2026-000215
+2026-10-04;-25.42;volny_cas;Voľný čas;OSO-2026-000250
+2026-10-04;-10.60;doprava;Cestovanie;OSO-2026-000259
+2026-10-04;-96.69;volny_cas;Voľný čas;OSO-2026-000306
+2026-10-05;-436.58;byvanie;Ukážkové bývanie;OSO-2026-000029
+2026-10-07;-20.56;doprava;Cestovanie;OSO-2026-000183
+2026-10-08;181.97;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000185
+2026-10-09;-55.10;potraviny;Nákup potravín;OSO-2026-000091
+2026-10-09;-21.97;volny_cas;Voľný čas;OSO-2026-000178
+2026-10-09;-96.61;ine_vydavky;Bežná platba;OSO-2026-000235
+2026-10-09;-76.17;ine_vydavky;Bežná platba;OSO-2026-000336
+2026-10-10;-113.93;investicie;Mesačný investičný vklad;OSO-2026-000030
+2026-10-10;-83.24;ine_vydavky;Bežná platba;OSO-2026-000300
+2026-10-14;-34.89;doprava;Cestovanie;OSO-2026-000036
+2026-10-14;-35.35;doprava;Cestovanie;OSO-2026-000058
+2026-10-14;-16.64;doprava;Cestovanie;OSO-2026-000200
+2026-10-16;-39.76;volny_cas;Voľný čas;OSO-2026-000313
+2026-10-18;-36.61;ine_vydavky;Bežná platba;OSO-2026-000062
+2026-10-19;-55.87;potraviny;Nákup potravín;OSO-2026-000177
+2026-10-22;174.81;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000322
+2026-10-24;-57.49;volny_cas;Voľný čas;OSO-2026-000068
+2026-10-24;-75.13;ine_vydavky;Bežná platba;OSO-2026-000098
+2026-10-26;-62.91;potraviny;Nákup potravín;OSO-2026-000137
+2026-10-27;-78.71;volny_cas;Voľný čas;OSO-2026-000258
+2026-10-27;-19.16;volny_cas;Voľný čas;OSO-2026-000314
+2026-10-28;-95.79;volny_cas;Voľný čas;OSO-2026-000155
+2026-10-28;-70.47;volny_cas;Voľný čas;OSO-2026-000257
+2026-10-29;-62.69;volny_cas;Voľný čas;OSO-2026-000269
+2026-10-30;-11.92;doprava;Cestovanie;OSO-2026-000063
+2026-11-01;1388.93;mzda;Ukážková mesačná mzda;OSO-2026-000031
+2026-11-01;-5.49;ine_vydavky;Bežná platba;OSO-2026-000266
+2026-11-02;-27.52;ine_vydavky;Bežná platba;OSO-2026-000039
+2026-11-04;-15.73;ine_vydavky;Bežná platba;OSO-2026-000188
+2026-11-04;-31.74;potraviny;Nákup potravín;OSO-2026-000334
+2026-11-05;-440.57;byvanie;Ukážkové bývanie;OSO-2026-000032
+2026-11-05;-76.33;volny_cas;Voľný čas;OSO-2026-000241
+2026-11-05;-11.38;ine_vydavky;Bežná platba;OSO-2026-000351
+2026-11-06;-78.95;volny_cas;Voľný čas;OSO-2026-000163
+2026-11-06;95.90;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000249
+2026-11-10;-145.54;investicie;Mesačný investičný vklad;OSO-2026-000033
+2026-11-10;-80.10;potraviny;Nákup potravín;OSO-2026-000198
+2026-11-10;-19.16;doprava;Cestovanie;OSO-2026-000234
+2026-11-12;-23.02;volny_cas;Voľný čas;OSO-2026-000111
+2026-11-15;-12.64;volny_cas;Voľný čas;OSO-2026-000277
+2026-11-15;-34.57;doprava;Cestovanie;OSO-2026-000299
+2026-11-16;-102.03;volny_cas;Voľný čas;OSO-2026-000283
+2026-11-17;22.82;iny_prijem;Ukážkový príležitostný príjem;OSO-2026-000301
+2026-11-17;-18.07;volny_cas;Voľný čas;OSO-2026-000304
