@@ -243,6 +243,32 @@ V repozitári sú serverové testy registrácie, hashovania hesiel a tokenov, ro
 
 Ručná kontrola rozhrania: registrácia a prihlásenie; vytvorenie účtu; import CSV a grafy; pridanie, úprava a zmazanie transakcie; filtrovanie; zdieľanie iba na čítanie; odobratie prístupu; odhlásenie; zachovanie dát po reštarte. Na kontrolu neplatných riadkov slúži `chybne_transakcie.csv` na samostatnom čistom účte.
 
+## Snímky obrazovky
+
+Snímky zachytávajú túto verziu aplikácie v tmavej téme nad syntetickými CSV v samostatnej ukážkovej databáze. Vytvorené boli s pomocou AI pri kontrole používateľského rozhrania.
+
+### Finančný prehľad
+
+Osobný účet s počiatočným zostatkom 1 000 € a údajmi za celé obdobie 01.01.2026 – 17.11.2026:
+
+![Finančný prehľad a súhrny](docs/screenshots/01-prehlad.jpg)
+
+Mesačné príjmy, bežné výdavky a investície spolu s rozdelením výdavkov podľa kategórií:
+
+![Mesačný prehľad a výdavky podľa kategórií](docs/screenshots/04-grafy.jpg)
+
+### Transakcie a filtrovanie
+
+Výber kategórie Doprava v tabuľke transakcií:
+
+![Filtrovanie transakcií podľa kategórie Doprava](docs/screenshots/02-transakcie.jpg)
+
+### Validovaný import CSV
+
+Import súboru `chybne_transakcie.csv` do samostatného čistého účtu: 10 riadkov, 3 uložené a 7 odmietnutých s dôvodom chyby.
+
+![Výsledok importu a chyby jednotlivých riadkov](docs/screenshots/03-import.jpg)
+
 ## Práca s AI a rozdelenie práce
 
 Pri práci sme použili **OpenAI Codex** na návrh štruktúry, prípravu kódu klienta aj servera, testov, syntetických CSV a dokumentácie. AI nám pomáhala aj s chybami pri spúšťaní, virtuálnym prostredím a postupom práce s Gitom. Použitie AI sa týkalo podstatnej časti implementácie.
