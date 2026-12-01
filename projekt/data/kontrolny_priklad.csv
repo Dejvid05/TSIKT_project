@@ -1,9 +1,0 @@
-date;amount;category;description;external_id
-2026-10-01;1000.00;mzda;Kontrolný syntetický príklad;CONTROL-1
-2026-10-02;-200.00;byvanie;Kontrolný syntetický príklad;CONTROL-2
-2026-10-05;-50.00;potraviny;Kontrolný syntetický príklad;CONTROL-3
-2026-10-10;-100.00;investicie;Kontrolný syntetický príklad;CONTROL-4
-2026-11-01;500.00;mzda;Kontrolný syntetický príklad;CONTROL-5
-2026-11-02;-100.00;byvanie;Kontrolný syntetický príklad;CONTROL-6
-2026-11-05;-25.00;potraviny;Kontrolný syntetický príklad;CONTROL-7
-2026-11-10;-50.00;investicie;Kontrolný syntetický príklad;CONTROL-8
