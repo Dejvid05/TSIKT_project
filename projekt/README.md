@@ -243,10 +243,6 @@ V repozitári sú serverové testy registrácie, hashovania hesiel a tokenov, ro
 
 Ručná kontrola rozhrania: registrácia a prihlásenie; vytvorenie účtu; import CSV a grafy; pridanie, úprava a zmazanie transakcie; filtrovanie; zdieľanie iba na čítanie; odobratie prístupu; odhlásenie; zachovanie dát po reštarte. Na kontrolu neplatných riadkov slúži `chybne_transakcie.csv` na samostatnom čistom účte.
 
-## Snímky obrazovky
-
-Snímky z tímovej aplikácie doplníme pred odovzdaním: finančný prehľad s grafmi, tabuľku transakcií a výsledok importu CSV. Budú uložené v `docs/screenshots/`.
-
 ## Práca s AI a rozdelenie práce
 
 Pri práci sme použili **OpenAI Codex** na návrh štruktúry, prípravu kódu klienta aj servera, testov, syntetických CSV a dokumentácie. AI nám pomáhala aj s chybami pri spúšťaní, virtuálnym prostredím a postupom práce s Gitom. Použitie AI sa týkalo podstatnej časti implementácie.
